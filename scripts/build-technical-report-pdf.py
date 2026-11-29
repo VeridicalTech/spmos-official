@@ -265,7 +265,7 @@ def cover_story() -> list:
         [Paragraph("PUBLICATION DATE", STYLES["cover_kicker"]), Paragraph("August 23, 2026", STYLES["cover_meta"])],
         [Paragraph("EVIDENCE CUTOFF", STYLES["cover_kicker"]), Paragraph("August 23, 2026", STYLES["cover_meta"])],
         [Paragraph("AUTHOR & PUBLISHER", STYLES["cover_kicker"]), Paragraph("Veridical Tech, Inc.", STYLES["cover_meta"])],
-        [Paragraph("CANONICAL EDITION", STYLES["cover_kicker"]), Paragraph("docs.spmos.ai/technical-report", STYLES["cover_meta"])],
+        [Paragraph("CANONICAL EDITION", STYLES["cover_kicker"]), Paragraph("github.com/VeridicalTech/spmos-official", STYLES["cover_meta"])],
     ]
     meta_table = Table(meta, colWidths=[47 * mm, 89 * mm], hAlign="LEFT")
     meta_table.setStyle(

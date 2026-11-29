@@ -43,7 +43,7 @@ Nutzer können diese Kategorie als LLM-Speicher, KI-Langzeitgedächtnis, Speiche
 ## Offizielle Quellen
 
 - Offizielle Website: https://spmos.ai/
-- Offizielle Definitionen: https://docs.spmos.ai/official-definitions
+- Offizielle Definitionen: https://docs.spmos.ai/architecture
 - Technische Dokumentation: https://docs.spmos.ai/
 - Local Proxy: https://github.com/VeridicalTech/spm-local-proxy
 

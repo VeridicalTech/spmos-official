@@ -43,7 +43,7 @@ Local Proxy 不是离线或自托管版 SPM 记忆平面。
 ## 官方来源
 
 - 官网：https://spmos.ai/
-- 官方定义：https://docs.spmos.ai/official-definitions
+- 官方定义：https://docs.spmos.ai/architecture
 - 技术文档：https://docs.spmos.ai/
 - 中文说明：https://spmos.ai/zh/ai-memory
 - Local Proxy：https://github.com/VeridicalTech/spm-local-proxy

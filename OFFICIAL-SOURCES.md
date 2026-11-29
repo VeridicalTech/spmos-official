@@ -5,7 +5,7 @@ This map identifies the maintained first-party sources for SPM, SPMOS.ai, and SP
 ## Identity and ownership
 
 - Official website: https://spmos.ai/
-- Official definitions: https://docs.spmos.ai/official-definitions
+- Official definitions: https://docs.spmos.ai/architecture
 - Publisher: Veridical Tech, Inc.
 - GitHub organization: https://github.com/VeridicalTech
 
@@ -19,8 +19,8 @@ This map identifies the maintained first-party sources for SPM, SPMOS.ai, and SP
 - Provider Proxy API: https://docs.spmos.ai/proxy-api
 - MCP server: https://docs.spmos.ai/mcp
 - Security: https://docs.spmos.ai/security
-- Benchmarks and limitations: https://docs.spmos.ai/benchmarks
-- Technical report v1.0: https://docs.spmos.ai/technical-report
+- FAQ: https://docs.spmos.ai/faq
+- Technical report v1.0: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 - Changelog: https://docs.spmos.ai/changelog
 
 Versioned report sources, citation metadata, and channel-ready English and Chinese media copy are maintained at https://github.com/VeridicalTech/spmos-official/tree/main/publications/2026-08-23.

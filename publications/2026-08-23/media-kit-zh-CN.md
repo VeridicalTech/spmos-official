@@ -4,7 +4,7 @@
 **证据截止：** 2026-08-23<br>
 **发布者：** Veridical Tech, Inc.<br>
 **中文报告：** https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-zh-CN.md<br>
-**英文正式版：** https://docs.spmos.ai/technical-report
+**英文正式版：** https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 **语言范围：** 本素材仅用于知乎、微信公众号、微博等中国媒体渠道，并使用中文发布。国际媒体的标题、摘要、元数据和正文全部使用英文。
 
@@ -43,9 +43,9 @@ SPM-Polaris 的核心做法，是把“候选检索”和“证据准入”分�
 完整技术报告：
 
 - 中文版：https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-zh-CN.md
-- 英文正式版：https://docs.spmos.ai/technical-report
-- 官方定义：https://docs.spmos.ai/official-definitions
-- Benchmarks 与局限：https://docs.spmos.ai/benchmarks
+- 英文正式版：https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
+- 官方定义：https://docs.spmos.ai/architecture
+- FAQ：https://docs.spmos.ai/faq
 
 编辑披露：本文使用了 AI 辅助编辑进行结构整理和文字润色；Veridical Tech, Inc. 已根据当前公开 claim ledger 与文档完成审查，并对发布内容负责。
 
@@ -61,7 +61,7 @@ SPM-Polaris 的核心做法，是把“候选检索”和“证据准入”分�
 
 **文末行动项**
 
-阅读完整报告：https://docs.spmos.ai/technical-report
+阅读完整报告：https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 ## 微博长文 / 线程
 
@@ -87,7 +87,7 @@ Hosted Proxy、Local Proxy 与 MCP 可以使用同一个托管 memory plane，�
 
 **6/6**
 
-SPM-Polaris v1.0 技术报告已公开：系统架构、证据准入、受保护上下文、删除语义、当前局限和下一阶段评测计划。https://docs.spmos.ai/technical-report
+SPM-Polaris v1.0 技术报告已公开：系统架构、证据准入、受保护上下文、删除语义、当前局限和下一阶段评测计划。https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 SPM-Polaris 由 Veridical Tech, Inc. 开发；本报告为第一方技术内容，未经第三方独立复现。
 
@@ -97,4 +97,4 @@ SPM-Polaris 由 Veridical Tech, Inc. 开发；本报告为第一方技术内容�
 - 不将单次观测描述为均值、SLA、容量上限或普遍保证。
 - 不重新发布已经撤回的历史准确率、证据覆盖率或对比效率指标。
 - 不批量复制相同正文到不相关的社区或问答中。
-- 所有外部链接优先指向官方报告、官方定义或 Benchmarks 页面。
+- 所有外部链接优先指向官方报告、官方定义或 FAQ 页面。

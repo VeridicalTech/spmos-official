@@ -8,7 +8,7 @@ authors:
   - name: "Veridical Tech, Inc."
 publisher:
   name: "Veridical Tech, Inc."
-url: "https://docs.spmos.ai/technical-report"
+url: "https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md"
 repository-code: "https://github.com/VeridicalTech/spmos-official"
 abstract: >-
   A first-party technical report describing SPM-Polaris evidence

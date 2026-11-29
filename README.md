@@ -54,13 +54,12 @@ People may describe the same problem as LLM memory, long-term AI memory, a memor
 ## Official sources
 
 - [SPMOS.ai official website](https://spmos.ai/)
-- [Official definitions](https://docs.spmos.ai/official-definitions)
+- [Architecture and definitions](https://docs.spmos.ai/architecture)
 - [Technical documentation](https://docs.spmos.ai/)
-- [Architecture](https://docs.spmos.ai/architecture)
 - [Integration comparison](https://docs.spmos.ai/integrations)
 - [Memory, evidence, and deletion](https://docs.spmos.ai/memory)
-- [Benchmarks and limitations](https://docs.spmos.ai/benchmarks)
-- [SPM-Polaris technical report v1.0](https://docs.spmos.ai/technical-report)
+- [FAQ](https://docs.spmos.ai/faq)
+- [SPM-Polaris technical report v1.0](https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md)
 - [Privacy policy](https://docs.spmos.ai/privacy)
 - [Terms of service](https://docs.spmos.ai/terms)
 
@@ -70,7 +69,7 @@ See [OFFICIAL-SOURCES.md](OFFICIAL-SOURCES.md) for the maintained verification m
 
 ## Technical publication
 
-The August 23, 2026 [SPM-Polaris technical report](https://docs.spmos.ai/technical-report) describes evidence admission, protected context compilation, integration boundaries, deletion, bounded first-party observations, limitations, and the next evaluation agenda. Versioned English and Chinese source editions, citation metadata, and channel-specific media copy are maintained in [`publications/2026-08-23`](publications/2026-08-23/README.md).
+The August 23, 2026 [SPM-Polaris technical report](https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md) describes evidence admission, protected context compilation, integration boundaries, deletion, bounded first-party observations, limitations, and the next evaluation agenda. Versioned English and Chinese source editions, citation metadata, and channel-specific media copy are maintained in [`publications/2026-08-23`](publications/2026-08-23/README.md).
 
 The report is a first-party technical communication by Veridical Tech, Inc. It is not peer reviewed or independently evaluated. International media use the English edition; Chinese media use the Chinese edition.
 

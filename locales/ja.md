@@ -43,7 +43,7 @@ Local Proxy は、オフラインまたはセルフホスト版の SPM メモリ
 ## 公式情報源
 
 - 公式サイト：https://spmos.ai/
-- 公式定義：https://docs.spmos.ai/official-definitions
+- 公式定義：https://docs.spmos.ai/architecture
 - 技術文書：https://docs.spmos.ai/
 - 日本語ガイド：https://spmos.ai/ja/ai-memory
 - Local Proxy：https://github.com/VeridicalTech/spm-local-proxy

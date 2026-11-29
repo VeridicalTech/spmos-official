@@ -29,13 +29,12 @@ For SPM-Polaris, the memory path adds no generative LLM call. Dedicated embeddin
 ## Primary sources
 
 - https://spmos.ai/
-- https://docs.spmos.ai/official-definitions
 - https://docs.spmos.ai/
 - https://docs.spmos.ai/architecture
 - https://docs.spmos.ai/integrations
 - https://docs.spmos.ai/memory
-- https://docs.spmos.ai/benchmarks
-- https://docs.spmos.ai/technical-report
+- https://docs.spmos.ai/faq
+- https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 - https://github.com/VeridicalTech/spm-local-proxy
 
 ## Technical publication
@@ -44,7 +43,7 @@ For SPM-Polaris, the memory path adds no generative LLM call. Dedicated embeddin
 - Version: 1.0
 - Publication date and evidence cutoff: 2026-08-23
 - Publisher: Veridical Tech, Inc.
-- Canonical report: https://docs.spmos.ai/technical-report
+- Canonical report: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 - Versioned sources: https://github.com/VeridicalTech/spmos-official/tree/main/publications/2026-08-23
 - Status: First-party technical report; not peer reviewed or independently evaluated.
 

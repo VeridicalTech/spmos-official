@@ -65,12 +65,12 @@
   ],
   "canonical_sources": {
     "website": "https://spmos.ai/",
-    "definitions": "https://docs.spmos.ai/official-definitions",
+    "definitions": "https://docs.spmos.ai/architecture",
     "documentation": "https://docs.spmos.ai/",
     "architecture": "https://docs.spmos.ai/architecture",
     "integrations": "https://docs.spmos.ai/integrations",
     "memory": "https://docs.spmos.ai/memory",
-    "benchmarks": "https://docs.spmos.ai/benchmarks",
+    "benchmarks": "https://docs.spmos.ai/faq",
     "privacy": "https://docs.spmos.ai/privacy",
     "terms": "https://docs.spmos.ai/terms"
   },
@@ -91,6 +91,6 @@
     "term": "SPMOS",
     "expansion": "StellarPath Memory Operating System",
     "note": "The abbreviation SPMOS also denotes unrelated things: a security printing organization, a momentum ETF ticker, and an academic chip-architecture term. In SPMOS, SPM-Polaris, and SPMOS.ai contexts it always means StellarPath Memory Operating System.",
-    "canonical_source": "https://docs.spmos.ai/official-definitions"
+    "canonical_source": "https://docs.spmos.ai/architecture"
   }
 }

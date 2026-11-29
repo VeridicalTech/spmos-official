@@ -9,7 +9,7 @@
 
 > This report describes the public behavior and evidence boundaries of SPM-Polaris. It is not an SLA, compliance certification, legal opinion, investment memorandum, or universal performance guarantee.
 
-> **Editorial update — November 18, 2026:** Product naming only. On September 16, 2026 the owner retired the public product version marker because the version number had no grounded basis; this edition therefore names the current production product SPM-Polaris without a version marker. No observation, measurement, evidence boundary, or evidence cutoff in this report changed. A later editorial edition of this report is published at https://docs.spmos.ai/technical-report.
+> **Editorial update — November 18, 2026:** Product naming only. On September 16, 2026 the owner retired the public product version marker because the version number had no grounded basis; this edition therefore names the current production product SPM-Polaris without a version marker. No observation, measurement, evidence boundary, or evidence cutoff in this report changed. A later editorial edition of this report is published at https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md.
 
 ## Abstract
 
@@ -162,12 +162,12 @@ Useful next experiments include:
 ## 10. Official sources
 
 - [Official website](https://spmos.ai/)
-- [Official definitions](https://docs.spmos.ai/official-definitions)
+- [Official definitions](https://docs.spmos.ai/architecture)
 - [Architecture](https://docs.spmos.ai/architecture)
 - [Integration boundaries](https://docs.spmos.ai/integrations)
 - [Memory, evidence, and deletion](https://docs.spmos.ai/memory)
 - [Security](https://docs.spmos.ai/security)
-- [Benchmarks and limitations](https://docs.spmos.ai/benchmarks)
+- [FAQ](https://docs.spmos.ai/faq)
 - [Open-source Local Proxy](https://github.com/VeridicalTech/spm-local-proxy)
 
 ## References
@@ -184,6 +184,6 @@ Veridical Tech, Inc. develops SPM and SPM-Polaris and therefore has a direct pro
 
 Suggested citation:
 
-> Veridical Tech, Inc. (2026). *SPM-Polaris: Evidence-Governed Memory and Context Management for Long-Horizon AI Agents* (Version 1.0). https://docs.spmos.ai/technical-report
+> Veridical Tech, Inc. (2026). *SPM-Polaris: Evidence-Governed Memory and Context Management for Long-Horizon AI Agents* (Version 1.0). https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 Copyright © 2026 Veridical Tech, Inc. All rights reserved. Public reading and citation are permitted. Redistribution or derivative publication requires permission from the publisher.

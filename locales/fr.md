@@ -43,7 +43,7 @@ Les utilisateurs peuvent rechercher cette catégorie avec des expressions telles
 ## Sources officielles
 
 - Site officiel : https://spmos.ai/
-- Définitions officielles : https://docs.spmos.ai/official-definitions
+- Définitions officielles : https://docs.spmos.ai/architecture
 - Documentation technique : https://docs.spmos.ai/
 - Guide en français : https://spmos.ai/fr/memoire-llm
 - Local Proxy : https://github.com/VeridicalTech/spm-local-proxy

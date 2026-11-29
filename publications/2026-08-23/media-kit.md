@@ -3,7 +3,7 @@
 **Release:** Technical report v1.0<br>
 **Evidence cutoff:** 2026-08-23<br>
 **Publisher:** Veridical Tech, Inc.<br>
-**Canonical report:** https://docs.spmos.ai/technical-report<br>
+**Canonical report:** https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md<br>
 **Disclosure:** All posts must identify Veridical Tech as the developer of SPM-Polaris and the evidence as first-party.
 
 **Language scope:** Use this kit only for international channels, and publish every title, description, metadata field, and post in English. Chinese-market copy is maintained separately in [`media-kit-zh-CN.md`](media-kit-zh-CN.md).
@@ -26,7 +26,7 @@ Official website: https://spmos.ai/
 
 Technical documentation: https://docs.spmos.ai/
 
-Technical report: https://docs.spmos.ai/technical-report
+Technical report: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 ### Hugging Face organization summary
 
@@ -46,7 +46,7 @@ The first-party technical report describes evidence admission, protected context
 
 - Publication date and evidence cutoff: August 23, 2026
 - Author and publisher: Veridical Tech, Inc.
-- Canonical web edition: https://docs.spmos.ai/technical-report
+- Canonical web edition: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 - Versioned source bundle: https://github.com/VeridicalTech/spmos-official/tree/technical-report-v1.0/publications/2026-08-23
 - Status: not peer reviewed or independently evaluated
 
@@ -66,10 +66,10 @@ SPM-Polaris separates candidate retrieval from evidence admission, protects prov
 
 Read *SPM-Polaris: Evidence-Governed Memory and Context Management for Long-Horizon AI Agents*, Version 1.0:
 
-- Canonical report: https://docs.spmos.ai/technical-report
+- Canonical report: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 - Versioned sources, frozen 2026-08-23 edition: https://github.com/VeridicalTech/spmos-official/tree/technical-report-v1.0/publications/2026-08-23
-- Official definitions: https://docs.spmos.ai/official-definitions
-- Benchmarks and limitations: https://docs.spmos.ai/benchmarks
+- Official definitions: https://docs.spmos.ai/architecture
+- FAQ: https://docs.spmos.ai/faq
 
 The report and current observations are first-party, not peer reviewed, and not independently reproduced. They are not an SLA, compliance certification, or universal performance guarantee.
 
@@ -105,7 +105,7 @@ Current limits matter: no current public production-near accuracy anchor, no p99
 
 **Day 7**
 
-Our technical report describes evidence admission, protected context compilation, credential boundaries, deletion, current observations, and the evaluation work still needed. First-party report by Veridical Tech, Inc.: https://docs.spmos.ai/technical-report?utm_source=x
+Our technical report describes evidence admission, protected context compilation, credential boundaries, deletion, current observations, and the evaluation work still needed. First-party report by Veridical Tech, Inc.: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md?utm_source=x
 
 ## Reddit profile post
 
@@ -133,7 +133,7 @@ The integration path is part of the treatment. Hosted Proxy is inline, Local Pro
 
 One bounded production observation involved an eligible Hosted Provider Proxy request with 66,265 original input tokens, 365 forwarded tokens, and 279 recalled tokens. It is one case—not an average, SLA, or universal savings guarantee. We currently do not publish a production-near accuracy anchor, p99, sustained-soak result, or Proxy/MCP equivalence claim.
 
-The full technical report and its limitations are here: https://docs.spmos.ai/technical-report
+The full technical report and its limitations are here: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 Questions we would value feedback on:
 
@@ -149,7 +149,7 @@ Long context is not the same as long-term memory.
 
 Our new SPM-Polaris technical report explains how evidence admission, protected context compilation, Hosted Proxy, Local Proxy, MCP, request receipts, and deletion fit together—and clearly separates current first-party observations from claims we are not yet ready to make.
 
-Read the report: https://docs.spmos.ai/technical-report
+Read the report: https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 SPM-Polaris is developed by Veridical Tech, Inc. This is a first-party technical report, not an independent certification.
 
@@ -164,7 +164,7 @@ SPM-Polaris is developed by Veridical Tech, Inc. This is a first-party technical
 - Language: English
 - Publisher: Veridical Tech, Inc.
 - Keywords: agent memory; LLM memory; long-term memory; context management; evidence provenance; Model Context Protocol; provider proxy; auditable memory; verifiable deletion
-- Related identifiers: https://spmos.ai/ ; https://docs.spmos.ai/technical-report ; https://github.com/VeridicalTech/spmos-official
+- Related identifiers: https://spmos.ai/ ; https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md ; https://github.com/VeridicalTech/spmos-official
 - Rights: Copyright © 2026 Veridical Tech, Inc. All rights reserved. Public reading and citation are permitted; redistribution or derivative publication requires permission.
 - Conflict disclosure: Veridical Tech, Inc. develops SPM and SPM-Polaris and has a direct product interest in the report. Results are first-party and not independently reproduced.
 - Editorial disclosure: AI-assisted editorial review was used; Veridical Tech, Inc. reviewed and accepts responsibility for the published content.

@@ -43,7 +43,7 @@ Los usuarios pueden buscar esta categoría como memoria LLM, memoria de IA a lar
 ## Fuentes oficiales
 
 - Sitio oficial: https://spmos.ai/
-- Definiciones oficiales: https://docs.spmos.ai/official-definitions
+- Definiciones oficiales: https://docs.spmos.ai/architecture
 - Documentación técnica: https://docs.spmos.ai/
 - Local Proxy: https://github.com/VeridicalTech/spm-local-proxy
 

@@ -9,7 +9,7 @@
 
 > 本报告描述 SPM-Polaris 的公开行为与证据边界。它不是 SLA、合规认证、法律意见、融资材料或普遍性能保证。
 
-> **编辑更新 —— 2026 年 11 月 18 日：** 仅涉及产品命名。2026 年 9 月 16 日，owner 撤下了公开的产品版本标记，因为该版本号缺乏依据；本版因此只以产品名 SPM-Polaris 指称当前生产产品，不带版本号。本报告中的任何观察、测量、证据边界与证据截止时间均未改变。本报告的更新版发布于 https://docs.spmos.ai/technical-report。
+> **编辑更新 —— 2026 年 11 月 18 日：** 仅涉及产品命名。2026 年 9 月 16 日，owner 撤下了公开的产品版本标记，因为该版本号缺乏依据；本版因此只以产品名 SPM-Polaris 指称当前生产产品，不带版本号。本报告中的任何观察、测量、证据边界与证据截止时间均未改变。本报告的更新版发布于 https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md。
 
 ## 摘要
 
@@ -162,12 +162,12 @@ Source tombstone 会阻止同一个 source identity 在同一 memory generation 
 ## 10. 官方来源
 
 - 官网：https://spmos.ai/
-- 官方定义：https://docs.spmos.ai/official-definitions
+- 官方定义：https://docs.spmos.ai/architecture
 - 架构：https://docs.spmos.ai/architecture
 - 接入边界：https://docs.spmos.ai/integrations
 - 记忆、证据与删除：https://docs.spmos.ai/memory
 - 安全：https://docs.spmos.ai/security
-- Benchmarks 与局限：https://docs.spmos.ai/benchmarks
+- FAQ：https://docs.spmos.ai/faq
 - 开源 Local Proxy：https://github.com/VeridicalTech/spm-local-proxy
 
 ## 参考文献
@@ -184,6 +184,6 @@ Veridical Tech, Inc. 开发 SPM 与 SPM-Polaris，因此与本报告存在直接
 
 建议引用：
 
-> Veridical Tech, Inc. (2026). *SPM-Polaris：面向长时程 AI Agent 的证据治理记忆与上下文管理*（Version 1.0）。https://docs.spmos.ai/technical-report
+> Veridical Tech, Inc. (2026). *SPM-Polaris：面向长时程 AI Agent 的证据治理记忆与上下文管理*（Version 1.0）。https://github.com/VeridicalTech/spmos-official/blob/main/publications/2026-08-23/technical-report-en.md
 
 Copyright © 2026 Veridical Tech, Inc. All rights reserved. 允许公开阅读与引用；转载或衍生发布需获得发布者许可。

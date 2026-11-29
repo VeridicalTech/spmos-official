@@ -43,7 +43,7 @@ Local Proxy는 SPM 메모리 플레인의 오프라인 또는 자체 호스팅 �
 ## 공식 출처
 
 - 공식 웹사이트: https://spmos.ai/
-- 공식 정의: https://docs.spmos.ai/official-definitions
+- 공식 정의: https://docs.spmos.ai/architecture
 - 기술 문서: https://docs.spmos.ai/
 - Local Proxy: https://github.com/VeridicalTech/spm-local-proxy
 

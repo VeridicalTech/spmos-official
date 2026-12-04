@@ -47,6 +47,18 @@ For SPM-Polaris, the memory path adds no generative LLM call. Dedicated embeddin
 - Versioned sources: https://github.com/VeridicalTech/spmos-official/tree/main/publications/2026-08-23
 - Status: First-party technical report; not peer reviewed or independently evaluated.
 
+## Current capabilities (2026-12-04)
+
+- Owner-controlled edits, usefulness feedback, and a pending/verified/rejected lesson gate: https://docs.spmos.ai/memory-lifecycle
+- Session archive and model-assisted distillation with a rule fallback: https://docs.spmos.ai/memory
+- Skill rendering with slot inputs: https://docs.spmos.ai/memory-lifecycle
+- Teams, presence, case artifacts, timelines, and team-confined delegated keys: https://docs.spmos.ai/teams
+- Evidence connector for CRM-style feeds: https://docs.spmos.ai/connector
+- Signed lifecycle webhooks: https://docs.spmos.ai/events
+- Recall metering reported by /v2/usage: https://docs.spmos.ai/plans
+- SPM Personal self-hosting: https://docs.spmos.ai/self-host
+- OpenViking and CowAgent adapters: https://docs.spmos.ai/harnesses
+
 ## Citation rule
 
 Preserve the distinction among SPMOS, SPM-Polaris, and SPMOS.ai. SPM is the approved short form of SPMOS. Do not infer unpublished capabilities, customer adoption, scientific conclusions, or performance guarantees.

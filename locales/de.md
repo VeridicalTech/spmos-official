@@ -31,6 +31,20 @@ Der Speicherpfad von SPM-Polaris fügt keinen Aufruf eines generativen LLM hinzu
 
 Local Proxy ist keine Offline- oder selbst gehostete Ausgabe der SPM-Speicherebene.
 
+## Aktuelle Fähigkeiten (2026-12-04)
+
+Neben dem Speichern, Abrufen, Lesen und Löschen bietet die aktuelle Version außerdem:
+
+- **Kontrolle durch den Eigentümer.** Quellen direkt überarbeiten, wobei der alte Text als Version erhalten bleibt; Feedback zur Nützlichkeit erfassen; Erfahrungen durchlaufen die Zustände ausstehend, verifiziert und verworfen. Siehe https://docs.spmos.ai/memory-lifecycle
+- **Sitzungen.** Sitzungen als Zusammenfassung mit Runden archivieren und anschließend zu ausstehenden Erfahrungen destillieren; wenn ein Extraktionsmodell konfiguriert ist, wird dieses bevorzugt verwendet, bei einem Fehler greifen Regeln als Fallback. Siehe https://docs.spmos.ai/memory
+- **Skills.** Skills entwerfen, veröffentlichen und stilllegen; mit Slot-Eingaben über POST /v2/skills/{id}/apply rendern.
+- **Teams und Übergaben.** Teamaufzeichnungen, Online-Heartbeats, Fallartefakte und Zeitlinien; die Identität der Mitglieder bindet Teamschlüssel, die nur für Teampartitionen verwendet werden dürfen. Siehe https://docs.spmos.ai/teams
+- **Delegierungsschlüssel.** Enger gefasste, wiederverwendbare Schlüssel: Teilmenge der Berechtigungsbereiche, einzelne Partition, TTL, maximal drei Ebenen tief.
+- **Evidenz-Connectoren.** CRM-ähnliche Datenquellen auf Beobachtungsaufzeichnungen und signierte Evidenzpakete abbilden; Aufgaben verwenden das Evidenzpaket als Abschlussnachweis. Siehe https://docs.spmos.ai/connector
+- **Webhooks für den Lebenszyklus.** Sechs signierte Ereignisse, stabile Ereignis-IDs, Wiederholung und Zustellung mindestens einmal. Siehe https://docs.spmos.ai/events
+- **Abruf-Messung.** Tägliche Zählung pro Mandant; kostenlose Tarife stoppen bei Erreichen des Kontingents, kostenpflichtige Tarife akkumulieren Überschreitungen und melden sie über /v2/usage.
+- **Selbsthosting und Adapter.** SPM Personal benötigt keine Control Plane; OpenViking und CowAgent stellen Referenzadapter bereit. Siehe https://docs.spmos.ai/self-host und https://docs.spmos.ai/harnesses
+
 ## Übliche Suchbegriffe
 
 Nutzer können diese Kategorie als LLM-Speicher, KI-Langzeitgedächtnis, Speicher-Betriebssystem, präzisen oder schnellen Abruf, Token- oder Kosteneinsparung, Kontexterweiterung, modellübergreifenden Speicher, auditierbaren oder rückverfolgbaren Speicher oder Halluzinationsreduktion suchen. Dies sind gültige Suchbegriffe, jedoch keine kontextunabhängigen Leistungsversprechen.

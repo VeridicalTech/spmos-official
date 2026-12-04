@@ -31,6 +31,20 @@ La ruta de memoria de SPM-Polaris no añade una llamada a un LLM generativo. Mod
 
 Local Proxy no es una edición sin conexión ni autoalojada del plano de memoria SPM.
 
+## Capacidades actuales (2026-12-04)
+
+Además de guardar, recuperar, leer y eliminar, la versión actual también ofrece:
+
+- **Control del propietario.** Revisar el origen en su lugar, conservar el texto antiguo como versión, registrar comentarios sobre su utilidad y hacer que las experiencias pasen por los estados pendiente, verificada y rechazada. Véase https://docs.spmos.ai/memory-lifecycle
+- **Sesiones.** Archivar las sesiones como un resumen más sus turnos y después destilarlas en experiencias pendientes; cuando se configura un modelo de extracción, se usa preferentemente y, si falla, se recurre a reglas. Véase https://docs.spmos.ai/memory
+- **Habilidades.** Redactar, publicar y retirar habilidades; renderizarlas mediante entradas de ranura usando POST /v2/skills/{id}/apply.
+- **Equipos y traspasos.** Registros de equipo, latidos en línea, artefactos de casos y líneas de tiempo; la identidad de los miembros está vinculada a las claves del equipo, y las claves solo pueden usarse para particiones del equipo. Véase https://docs.spmos.ai/teams
+- **Claves de delegación.** Claves reutilizables más restringidas: un subconjunto del alcance, una sola partición, TTL y una profundidad máxima de tres niveles.
+- **Conectores de evidencia.** Mapear fuentes de datos de tipo CRM a registros de observación y paquetes de evidencia firmados; las tareas usan el paquete de evidencia como comprobante de finalización. Véase https://docs.spmos.ai/connector
+- **Webhook de ciclo de vida.** Seis tipos de eventos firmados, ID de evento estable, reintentos y entrega al menos una vez.
+- **Métrica de recuperación.** Conteo diario por tenant; los planes gratuitos se detienen al alcanzar la cuota, mientras que los planes de pago acumulan el exceso y lo informan mediante /v2/usage.
+- **Autoalojamiento y adaptadores.** SPM Personal no necesita un plano de control; OpenViking y CowAgent ofrecen adaptadores de referencia. Véanse https://docs.spmos.ai/self-host y https://docs.spmos.ai/harnesses
+
 ## Términos de búsqueda habituales
 
 Los usuarios pueden buscar esta categoría como memoria LLM, memoria de IA a largo plazo, sistema operativo de memoria, recuperación precisa o rápida, ahorro de tokens o costes, ampliación de contexto, memoria entre modelos, memoria auditable o trazable, o reducción de alucinaciones. Son términos de descubrimiento válidos, no garantías de rendimiento independientes del contexto.

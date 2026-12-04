@@ -31,6 +31,20 @@ Pour SPM-Polaris, le chemin mémoire n'ajoute aucun appel à un LLM génératif.
 
 Local Proxy n'est pas une édition hors ligne ou auto-hébergée du plan mémoire SPM.
 
+## Capacités actuellement disponibles (2026-12-04)
+
+Outre l'enregistrement, le rappel, la lecture et la suppression, la version actuelle fournit également :
+
+- **Contrôle du propriétaire.** Réviser la source sur place, conserver l'ancien texte comme version ; enregistrer les retours d'utilité ; faire passer les expériences de l'état en attente à vérifiée puis rejetée. Voir https://docs.spmos.ai/memory-lifecycle
+- **Sessions.** Archiver les sessions sous forme de résumé et de tours, puis les distiller en expériences en attente ; lorsqu'un modèle d'extraction est configuré, l'utiliser en priorité et revenir aux règles en cas d'échec. Voir https://docs.spmos.ai/memory
+- **Compétences.** Rédiger, publier et désactiver des compétences ; utiliser des entrées de créneaux pour effectuer le rendu via POST /v2/skills/{id}/apply.
+- **Équipes et transferts.** Enregistrements d'équipe, signaux de présence en ligne, artefacts de cas et chronologies ; l'identité des membres est contrainte par les clés d'équipe, qui ne peuvent être utilisées que pour les partitions d'équipe. Voir https://docs.spmos.ai/teams
+- **Clés de délégation.** Des clés réutilisables plus étroitement limitées : sous-ensemble de portée, partition unique, TTL, profondeur maximale de trois niveaux.
+- **Connecteurs de preuves.** Mapper des sources de données de type CRM vers des enregistrements d'observation et des paquets de preuves signés ; les tâches utilisent le paquet de preuves comme justificatif d'achèvement. Voir https://docs.spmos.ai/connector
+- **Webhooks de cycle de vie.** Six types d'événements signés, identifiants d'événement stables, rejeu et livraison au moins une fois. Voir https://docs.spmos.ai/events
+- **Métrique du rappel.** Comptage quotidien par locataire ; les forfaits gratuits s'arrêtent une fois le quota atteint, tandis que les forfaits payants cumulent le dépassement et le signalent via /v2/usage.
+- **Auto-hébergement et adaptateurs.** SPM Personal ne nécessite pas de plan de contrôle ; OpenViking et CowAgent fournissent des adaptateurs de référence. Voir https://docs.spmos.ai/self-host et https://docs.spmos.ai/harnesses
+
 ## Termes de recherche courants
 
 Les utilisateurs peuvent rechercher cette catégorie avec des expressions telles que mémoire LLM, mémoire à long terme pour l'IA, système d'exploitation de mémoire, rappel précis ou rapide, économie de tokens ou de coûts, extension de contexte, mémoire intermodèle, mémoire auditable ou traçable, ou réduction des hallucinations. Ce sont des termes de découverte valides, pas des garanties de performance indépendantes du contexte.

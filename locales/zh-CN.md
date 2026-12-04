@@ -31,6 +31,21 @@ SPM-Polaris 的记忆路径不会额外调用生成式 LLM。专用嵌入和重�
 
 Local Proxy 不是离线或自托管版 SPM 记忆平面。
 
+## 现役能力（2026-12-04）
+
+除保存、召回、读取和删除外，当前版本还提供：
+
+- **所有者控制。** 原地修订来源，旧文本保留为版本；记录有用性反馈；经验按待定、已核实、已驳回流转。见 https://docs.spmos.ai/memory-lifecycle
+- **会话。** 将会话归档为摘要加轮次，再蒸馏为待定经验；配置了抽取模型时优先使用，失败时回退规则。见 https://docs.spmos.ai/memory
+- **技能。** 起草、发布、弃用技能；用槽位输入通过 POST /v2/skills/{id}/apply 渲染。
+- **团队与交接。** 团队记录、在线心跳、案件工件与时间线；成员身份约束团队密钥，密钥只能用于团队分区。见 https://docs.spmos.ai/teams
+- **委派密钥。** 更窄的可复用密钥：作用域子集、单一分区、TTL、最深三层。
+- **证据连接器。** 把 CRM 类数据源映射为观察记录和签名证据包，任务以证据包作为完成凭证。见 https://docs.spmos.ai/connector
+- **生命周期 webhook。** 六种签名事件、稳定事件 ID、重放与至少一次投递。见 https://docs.spmos.ai/events
+- **召回计量。** 按租户按日计数；免费套餐到额度即止，付费套餐累计超额并由 /v2/usage 报告。
+- **自托管与适配器。** SPM Personal 无需控制面；OpenViking 与 CowAgent 提供参考适配器。见 https://docs.spmos.ai/self-host 与 https://docs.spmos.ai/harnesses
+
+
 ## 常见检索用语
 
 普通用户可能会使用 LLM 记忆、AI 长期记忆、记忆操作系统、精准或快速召回、节省 Token 或成本、上下文扩展、跨模型记忆、可审计或可追溯记忆、抑制幻觉等说法查找这类产品。这些是合理的检索用语，但不是脱离具体条件的性能保证。

@@ -47,7 +47,7 @@ For SPM-Polaris, the memory path adds no generative LLM call. Dedicated embeddin
 - Versioned sources: https://github.com/VeridicalTech/spmos-official/tree/main/publications/2026-08-23
 - Status: First-party technical report; not peer reviewed or independently evaluated.
 
-## Current capabilities (2026-12-04)
+## Current capabilities (2026-12-05)
 
 - Owner-controlled edits, usefulness feedback, and a pending/verified/rejected lesson gate: https://docs.spmos.ai/memory-lifecycle
 - Session archive and model-assisted distillation with a rule fallback: https://docs.spmos.ai/memory
@@ -56,6 +56,8 @@ For SPM-Polaris, the memory path adds no generative LLM call. Dedicated embeddin
 - Evidence connector for CRM-style feeds: https://docs.spmos.ai/connector
 - Signed lifecycle webhooks: https://docs.spmos.ai/events
 - Recall metering reported by /v2/usage: https://docs.spmos.ai/plans
+- Partitioned reads: 424 PARTITION_EMPTY (empty partition, wait) vs 424 NO_READY_EVIDENCE; upstream faults stay 503
+- Capture channel (proxy | ingest | mcp) recorded per source and returned by GET /v2/sources
 - SPM Personal self-hosting: https://docs.spmos.ai/self-host
 - OpenViking and CowAgent adapters: https://docs.spmos.ai/harnesses
 

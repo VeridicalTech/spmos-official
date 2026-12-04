@@ -31,7 +31,7 @@ Pour SPM-Polaris, le chemin mémoire n'ajoute aucun appel à un LLM génératif.
 
 Local Proxy n'est pas une édition hors ligne ou auto-hébergée du plan mémoire SPM.
 
-## Capacités actuellement disponibles (2026-12-04)
+## Capacités actuellement disponibles (2026-12-05)
 
 Outre l'enregistrement, le rappel, la lecture et la suppression, la version actuelle fournit également :
 
@@ -43,6 +43,8 @@ Outre l'enregistrement, le rappel, la lecture et la suppression, la version actu
 - **Connecteurs de preuves.** Mapper des sources de données de type CRM vers des enregistrements d'observation et des paquets de preuves signés ; les tâches utilisent le paquet de preuves comme justificatif d'achèvement. Voir https://docs.spmos.ai/connector
 - **Webhooks de cycle de vie.** Six types d'événements signés, identifiants d'événement stables, rejeu et livraison au moins une fois. Voir https://docs.spmos.ai/events
 - **Métrique du rappel.** Comptage quotidien par locataire ; les forfaits gratuits s'arrêtent une fois le quota atteint, tandis que les forfaits payants cumulent le dépassement et le signalent via /v2/usage.
+- **Lectures par partition.** Une partition qui existe mais est vide répond `424 PARTITION_EMPTY` (attendre l'ingestion) ; une partition sans élément prêt répond `424 NO_READY_EVIDENCE`. Une panne en amont reste un `503`.
+- **Canal de capture.** Chaque source enregistre le canal qui l'a capturée (`proxy`, `ingest`, `mcp`) et `GET /v2/sources` le renvoie. Une question dans une autre langue que le corpus est reformulée et la formulation d'origine est conservée comme candidat supplémentaire ; le plancher lexical décide toujours de l'admission.
 - **Auto-hébergement et adaptateurs.** SPM Personal ne nécessite pas de plan de contrôle ; OpenViking et CowAgent fournissent des adaptateurs de référence. Voir https://docs.spmos.ai/self-host et https://docs.spmos.ai/harnesses
 
 ## Termes de recherche courants

@@ -31,7 +31,7 @@ SPM-Polaris 的记忆路径不会额外调用生成式 LLM。专用嵌入和重�
 
 Local Proxy 不是离线或自托管版 SPM 记忆平面。
 
-## 现役能力（2026-12-04）
+## 现役能力（2026-12-05）
 
 除保存、召回、读取和删除外，当前版本还提供：
 
@@ -43,6 +43,8 @@ Local Proxy 不是离线或自托管版 SPM 记忆平面。
 - **证据连接器。** 把 CRM 类数据源映射为观察记录和签名证据包，任务以证据包作为完成凭证。见 https://docs.spmos.ai/connector
 - **生命周期 webhook。** 六种签名事件、稳定事件 ID、重放与至少一次投递。见 https://docs.spmos.ai/events
 - **召回计量。** 按租户按日计数；免费套餐到额度即止，付费套餐累计超额并由 /v2/usage 报告。
+- **分区读取。** 分区存在但为空时返回 424 PARTITION_EMPTY（等待摄取），没有任何就绪证据时返回 424 NO_READY_EVIDENCE；上游故障仍是 503。
+- **捕获通道。** 每条来源记录捕获它的通道（proxy、ingest、mcp），GET /v2/sources 会返回该字段。提问语言与语料不同的问句会被改写，并把原始说法保留为额外候选；准入仍由词面下限决定。
 - **自托管与适配器。** SPM Personal 无需控制面；OpenViking 与 CowAgent 提供参考适配器。见 https://docs.spmos.ai/self-host 与 https://docs.spmos.ai/harnesses
 
 

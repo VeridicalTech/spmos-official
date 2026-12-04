@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_reviewed": "2026-12-04",
+  "last_reviewed": "2026-12-05",
   "repository_purpose": "Official public identity, citation, and verification surface; no hosted-service or SPM-Polaris source code.",
   "available_languages": [
     "en",
@@ -153,6 +153,16 @@
       "name": "Harness adapters",
       "summary": "OpenViking message parts and CowAgent plugin events have reference adapters; the bridge stays at HTTP or MCP.",
       "surface": "integrations/bridges"
+    },
+    {
+      "name": "Partitioned read contract",
+      "summary": "Recall inside a partition distinguishes an existing-but-empty partition (424 PARTITION_EMPTY, wait for ingest) from one with nothing ready (424 NO_READY_EVIDENCE). The two codes are not interchangeable, and upstream trouble is a 503.",
+      "surface": "POST /v2/recall (424 detail.code)"
+    },
+    {
+      "name": "Capture channel on sources",
+      "summary": "Every source records the channel that captured it (proxy, ingest or mcp) in its own column, surfaced by GET /v2/sources so a reader can tell where a memory came from. Cross-language questions restate the query and keep the original phrasing as an extra candidate; the lexical floor still decides admission.",
+      "surface": "GET /v2/sources, POST /v2/recall, POST /v2/ingest (origin)"
     }
   ]
 }

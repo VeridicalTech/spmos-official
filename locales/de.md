@@ -31,7 +31,7 @@ Der Speicherpfad von SPM-Polaris fügt keinen Aufruf eines generativen LLM hinzu
 
 Local Proxy ist keine Offline- oder selbst gehostete Ausgabe der SPM-Speicherebene.
 
-## Aktuelle Fähigkeiten (2026-12-04)
+## Aktuelle Fähigkeiten (2026-12-05)
 
 Neben dem Speichern, Abrufen, Lesen und Löschen bietet die aktuelle Version außerdem:
 
@@ -43,6 +43,8 @@ Neben dem Speichern, Abrufen, Lesen und Löschen bietet die aktuelle Version au�
 - **Evidenz-Connectoren.** CRM-ähnliche Datenquellen auf Beobachtungsaufzeichnungen und signierte Evidenzpakete abbilden; Aufgaben verwenden das Evidenzpaket als Abschlussnachweis. Siehe https://docs.spmos.ai/connector
 - **Webhooks für den Lebenszyklus.** Sechs signierte Ereignisse, stabile Ereignis-IDs, Wiederholung und Zustellung mindestens einmal. Siehe https://docs.spmos.ai/events
 - **Abruf-Messung.** Tägliche Zählung pro Mandant; kostenlose Tarife stoppen bei Erreichen des Kontingents, kostenpflichtige Tarife akkumulieren Überschreitungen und melden sie über /v2/usage.
+- **Partitionslesen.** Existiert eine Partition, ist aber leer, antwortet sie mit `424 PARTITION_EMPTY` (auf Ingestion warten); gibt es nichts Bereites, mit `424 NO_READY_EVIDENCE`. Störungen stromaufwärts bleiben ein `503`.
+- **Erfassungskanal.** Jede Quelle hält den Kanal fest, über den sie erfasst wurde (`proxy`, `ingest`, `mcp`); `GET /v2/sources` liefert ihn. Fragen in einer anderen Sprache als der Korpus werden umformuliert, die ursprüngliche Formulierung bleibt als zusätzlicher Kandidat; über die Zulassung entscheidet weiterhin die lexikalische Untergrenze.
 - **Selbsthosting und Adapter.** SPM Personal benötigt keine Control Plane; OpenViking und CowAgent stellen Referenzadapter bereit. Siehe https://docs.spmos.ai/self-host und https://docs.spmos.ai/harnesses
 
 ## Übliche Suchbegriffe

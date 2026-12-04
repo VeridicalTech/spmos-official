@@ -30,7 +30,7 @@ SPM-Polaris places a governed memory plane around model-provider workflows. Cand
 
 For SPM-Polaris, the memory path adds no generative LLM call. Admission, deterministic compression, lifecycle, refusal, and receipt decisions use deterministic logic. Dedicated embedding and reranking models may still process relevant source, query, and candidate text. The configured upstream provider performs the requested model inference.
 
-## Current capabilities (2026-12-04)
+## Current capabilities (2026-12-05)
 
 Beyond save, recall, read and delete, the current release exposes:
 
@@ -42,6 +42,8 @@ Beyond save, recall, read and delete, the current release exposes:
 - **Evidence connector.** Map CRM-style feeds to observations and signed evidence packs, with evidence-gated task completion. See [Evidence connector](https://docs.spmos.ai/connector).
 - **Lifecycle webhooks.** Six signed event types with stable IDs, replay and at-least-once delivery. See [Lifecycle webhooks](https://docs.spmos.ai/events).
 - **Recall metering.** Per-tenant daily counts; free plans stop at the allowance and paid plans accrue overage, reported by `/v2/usage`.
+- **Partitioned reads.** Inside a partition, an existing-but-empty one answers `424 PARTITION_EMPTY` (wait for ingest) while one with nothing ready answers `424 NO_READY_EVIDENCE`; upstream trouble stays a `503`.
+- **Capture channel.** Every source records the channel that captured it (`proxy`, `ingest`, `mcp`) and `GET /v2/sources` returns it. A question asked in another language than the corpus is restated and the first phrasing kept as an extra candidate; the lexical floor still decides admission.
 - **Self-hosting and adapters.** SPM Personal runs without a control plane; OpenViking and CowAgent have reference adapters. See [Self-host](https://docs.spmos.ai/self-host) and [Personal-agent harnesses](https://docs.spmos.ai/harnesses).
 
 MCP clients reach the same surfaces through tools (`lesson_*`, `session_*`, `skill_*`, `team_*`, `artifact_add`, `case_timeline`, `delegate_key`, `usage`) when the key holds the matching scope.

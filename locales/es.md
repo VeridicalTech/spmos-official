@@ -31,7 +31,7 @@ La ruta de memoria de SPM-Polaris no añade una llamada a un LLM generativo. Mod
 
 Local Proxy no es una edición sin conexión ni autoalojada del plano de memoria SPM.
 
-## Capacidades actuales (2026-12-04)
+## Capacidades actuales (2026-12-05)
 
 Además de guardar, recuperar, leer y eliminar, la versión actual también ofrece:
 
@@ -43,6 +43,8 @@ Además de guardar, recuperar, leer y eliminar, la versión actual también ofre
 - **Conectores de evidencia.** Mapear fuentes de datos de tipo CRM a registros de observación y paquetes de evidencia firmados; las tareas usan el paquete de evidencia como comprobante de finalización. Véase https://docs.spmos.ai/connector
 - **Webhook de ciclo de vida.** Seis tipos de eventos firmados, ID de evento estable, reintentos y entrega al menos una vez.
 - **Métrica de recuperación.** Conteo diario por tenant; los planes gratuitos se detienen al alcanzar la cuota, mientras que los planes de pago acumulan el exceso y lo informan mediante /v2/usage.
+- **Lecturas por partición.** Si la partición existe pero está vacía responde `424 PARTITION_EMPTY` (esperar la ingesta); si no hay nada listo, `424 NO_READY_EVIDENCE`. Un fallo del servicio superior sigue siendo `503`.
+- **Canal de captura.** Cada fuente registra el canal que la capturó (`proxy`, `ingest`, `mcp`) y `GET /v2/sources` lo devuelve. Las preguntas en otro idioma que el corpus se reformulan y la formulación original se conserva como candidato adicional; la admisión sigue dependiendo del mínimo léxico.
 - **Autoalojamiento y adaptadores.** SPM Personal no necesita un plano de control; OpenViking y CowAgent ofrecen adaptadores de referencia. Véanse https://docs.spmos.ai/self-host y https://docs.spmos.ai/harnesses
 
 ## Términos de búsqueda habituales

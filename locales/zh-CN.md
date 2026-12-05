@@ -41,6 +41,7 @@ Local Proxy 不是离线或自托管版 SPM 记忆平面。
 - **团队与交接。** 团队记录、在线心跳、案件工件与时间线；成员身份约束团队密钥，密钥只能用于团队分区。见 https://docs.spmos.ai/teams DELETE /v2/teams/{id} 删除团队记录。
 - **OAuth 密钥。** 面向无法保存 API 密钥的客户端的 PKCE 授权码流程：在 /.well-known/oauth-authorization-server 发现，在 /oauth/register 注册，并用粘贴的密钥换取限定范围的令牌。令牌绑定该密钥，撤销密钥后立即失效。
 - **找回密码与边缘限流。** POST /v2/auth/recovery 发送指向应用的邮件，链接一次有效，页面先确认再消耗令牌，收件扫描器无法使其失效。注册验证使用六位数字。认证前的按 IP 限流：/v2 每分钟 120 次，OAuth 每分钟 60 次，找回每分钟 30 次，超出返回 429 与 Retry-After。
+- **删除与用量语义。** 删除不存在或已清除的 id 返回 200、status=not_found 并在 not_found[] 带出该 id；/v2/usage 的 ingest_count 是当月受理摄取数，60 秒配额表保留在 runtime_quota；技能占位符容忍空格与非 ASCII；幂等键 8–128 字符；结束的 agent 用 DELETE /v2/agents/{actor_id} 删除。
 - **委派密钥。** 更窄的可复用密钥：作用域子集、单一分区、TTL、最深三层。作用域也可写成 read/remember/delete 等工具名。
 - **证据连接器。** 把 CRM 类数据源映射为观察记录和签名证据包，任务以证据包作为完成凭证。见 https://docs.spmos.ai/connector
 - **生命周期 webhook。** 六种签名事件、稳定事件 ID、重放与至少一次投递。见 https://docs.spmos.ai/events

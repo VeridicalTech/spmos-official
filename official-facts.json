@@ -121,8 +121,8 @@
     },
     {
       "name": "Teams and hand-off",
-      "summary": "Informational team records, presence heartbeats, case artifacts and a case timeline. Only non-observer members may mint team keys, and those keys are confined to the team's partitions.",
-      "surface": "/v2/teams, /v2/agents, /v2/artifacts, /v2/cases/{case}/timeline, DELETE /v2/teams/{id}"
+      "summary": "Informational team records, presence heartbeats, case artifacts and a case timeline. Only non-observer members may mint team keys, and those keys are confined to the team's partitions. Finished agents are removed with DELETE /v2/agents/{actor_id}.",
+      "surface": "/v2/teams, /v2/agents, /v2/artifacts, /v2/cases/{case}/timeline, DELETE /v2/teams/{id}, DELETE /v2/agents/{actor_id}"
     },
     {
       "name": "Delegated keys",
@@ -136,7 +136,7 @@
     },
     {
       "name": "Password recovery and edge limits",
-      "summary": "POST /v2/auth/recovery mails a single-use app link; the page confirms before spending it, so an inbox scanner cannot invalidate the link. Sign-up verification uses six digits. Per-IP edge windows apply before authentication: 120/min on /v2, 60/min on OAuth and 30/min on recovery, answered with 429 and Retry-After.",
+      "summary": "POST /v2/auth/recovery mails a single-use app link; the page confirms before spending it, so an inbox scanner cannot invalidate the link. Sign-up verification uses six digits. Per-IP edge windows apply before authentication: 120/min on /v2, 60/min on OAuth and 30/min on recovery, answered with 429 and Retry-After. Cross-origin browser calls are allowed only for origins listed in SPM_ALLOWED_ORIGINS.",
       "surface": "POST /v2/auth/recovery, /oauth/*, /v2/*"
     },
     {
@@ -173,6 +173,26 @@
       "name": "Capture channel on sources",
       "summary": "Every source records the channel that captured it (proxy, ingest or mcp) in its own column, surfaced by GET /v2/sources so a reader can tell where a memory came from. Cross-language questions restate the query and keep the original phrasing as an extra candidate; the lexical floor still decides admission.",
       "surface": "GET /v2/sources, POST /v2/recall, POST /v2/ingest (origin)"
+    },
+    {
+      "name": "Structured delete answers",
+      "summary": "Deleting an id that never existed or is already purged answers 200 with status not_found and the id in not_found[], the same field read and status use, so retries stay idempotent.",
+      "surface": "POST /v2/purge, internal data-plane delete"
+    },
+    {
+      "name": "Usage readings",
+      "summary": "GET /v2/usage reports the month's accepted ingests as ingest_count; the 60-second quota gauge stays under runtime_quota. Recalls and refusals are sampled within the published window and flagged as lower bounds past the sample cap.",
+      "surface": "GET /v2/usage"
+    },
+    {
+      "name": "Skill slot syntax",
+      "summary": "Skill bodies fill {{slot}} placeholders; whitespace inside the braces is ignored and non-ASCII slot names work. The stored input_schema is descriptive, not an automatic binding.",
+      "surface": "POST /v2/skills, POST /v2/skills/{id}/apply"
+    },
+    {
+      "name": "Idempotency keys",
+      "summary": "remember and delete require an idempotency_key of 8 to 128 characters; a retry with the same key does not write or delete twice.",
+      "surface": "MCP remember, MCP delete"
     }
   ]
 }

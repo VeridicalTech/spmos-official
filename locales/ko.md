@@ -41,6 +41,7 @@ Local Proxy는 SPM 메모리 플레인의 오프라인 또는 자체 호스팅 �
 - **팀과 인계.** 팀 기록, 온라인 하트비트, 사건 아티팩트 및 타임라인을 관리합니다. 구성원 신원은 팀 키의 사용 범위를 팀으로 제한하며, 키는 팀 파티션에만 사용할 수 있습니다. https://docs.spmos.ai/teams 참조 DELETE /v2/teams/{id}로 팀 기록을 삭제합니다.
 - **OAuth 키.** API 키를 저장할 수 없는 클라이언트를 위한 PKCE 인증 코드 흐름입니다. /.well-known/oauth-authorization-server에서 검색하고 /oauth/register에서 등록한 뒤, 붙여넣은 키를 범위가 제한된 토큰으로 교환합니다. 토큰은 그 키에 묶이며 키를 폐기하면 즉시 무효가 됩니다.
 - **비밀번호 복구와 엣지 제한.** POST /v2/auth/recovery 는 앱으로 향하는 일회용 링크를 보내고, 페이지는 확인 후에 토큰을 소모하므로 메일함 스캐너가 링크를 무효화하지 못합니다. 가입 확인은 여섯 자리 코드를 사용합니다. 인증 전에 IP별 제한이 적용됩니다(/v2 분당 120, OAuth 분당 60, 복구 분당 30, 초과 시 429 와 Retry-After).
+- **삭제와 사용량 의미.** 없거나 이미 정리된 id 는 200 과 status=not_found, not_found[] 에 id 를 반환합니다. ingest_count 는 당월 승인된 수집 수이고 60초 게이지는 runtime_quota 에 남습니다. 슬롯은 공백과 비ASCII 를 허용하고 멱등 키는 8–128자이며 종료된 agent 는 DELETE /v2/agents/{actor_id} 로 삭제합니다.
 - **위임 키.** 더 좁은 범위로 재사용할 수 있는 키로, 범위 하위 집합, 단일 파티션, TTL 및 최대 3단계 깊이를 지원합니다. 범위 이름은 read/remember/delete 같은 도구 이름으로도 쓸 수 있습니다.
 - **증거 커넥터.** CRM 유형의 데이터 소스를 관찰 기록과 서명된 증거 패키지로 매핑하며, 작업은 증거 패키지를 완료 증명으로 사용합니다. https://docs.spmos.ai/connector 참조
 - **수명 주기 webhook.** 서명된 이벤트 6종, 안정적인 이벤트 ID, 재생 및 최소 한 번 전달을 제공합니다. https://docs.spmos.ai/events 참조

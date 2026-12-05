@@ -38,8 +38,9 @@ Local Proxy 不是离线或自托管版 SPM 记忆平面。
 - **所有者控制。** 原地修订来源，旧文本保留为版本；记录有用性反馈；经验按待定、已核实、已驳回流转。见 https://docs.spmos.ai/memory-lifecycle
 - **会话。** 将会话归档为摘要加轮次，再蒸馏为待定经验；配置了抽取模型时优先使用，失败时回退规则。见 https://docs.spmos.ai/memory
 - **技能。** 起草、发布、弃用技能；用槽位输入通过 POST /v2/skills/{id}/apply 渲染。
-- **团队与交接。** 团队记录、在线心跳、案件工件与时间线；成员身份约束团队密钥，密钥只能用于团队分区。见 https://docs.spmos.ai/teams
-- **委派密钥。** 更窄的可复用密钥：作用域子集、单一分区、TTL、最深三层。
+- **团队与交接。** 团队记录、在线心跳、案件工件与时间线；成员身份约束团队密钥，密钥只能用于团队分区。见 https://docs.spmos.ai/teams DELETE /v2/teams/{id} 删除团队记录。
+- **OAuth 密钥。** 面向无法保存 API 密钥的客户端的 PKCE 授权码流程：在 /.well-known/oauth-authorization-server 发现，在 /oauth/register 注册，并用粘贴的密钥换取限定范围的令牌。
+- **委派密钥。** 更窄的可复用密钥：作用域子集、单一分区、TTL、最深三层。作用域也可写成 read/remember/delete 等工具名。
 - **证据连接器。** 把 CRM 类数据源映射为观察记录和签名证据包，任务以证据包作为完成凭证。见 https://docs.spmos.ai/connector
 - **生命周期 webhook。** 六种签名事件、稳定事件 ID、重放与至少一次投递。见 https://docs.spmos.ai/events
 - **召回计量。** 按租户按日计数；免费套餐到额度即止，付费套餐累计超额并由 /v2/usage 报告。

@@ -111,7 +111,7 @@
     },
     {
       "name": "Session archive and distillation",
-      "summary": "Archive a finished session as one summary plus turns, then distil it into pending lessons. The extraction model is used when configured and the rule extractor otherwise.",
+      "summary": "Archive a finished session as one summary plus turns, then distil it into pending lessons; refused turns are reported with their index and code. The extraction model is used when configured and the rule extractor otherwise.",
       "surface": "POST /v2/sessions/commit, POST /v2/sessions/{id}/distill"
     },
     {
@@ -122,12 +122,17 @@
     {
       "name": "Teams and hand-off",
       "summary": "Informational team records, presence heartbeats, case artifacts and a case timeline. Only non-observer members may mint team keys, and those keys are confined to the team's partitions.",
-      "surface": "/v2/teams, /v2/agents, /v2/artifacts, /v2/cases/{case}/timeline"
+      "surface": "/v2/teams, /v2/agents, /v2/artifacts, /v2/cases/{case}/timeline, DELETE /v2/teams/{id}"
     },
     {
       "name": "Delegated keys",
-      "summary": "Mint a narrower, reusable key with a scope subset, one partition, a TTL and a delegation depth of at most three.",
+      "summary": "Mint a narrower, reusable key with a scope subset, one partition, a TTL and a delegation depth of at most three.. Scope names may also be given as the MCP tool names read/remember/delete",
       "surface": "POST /v2/keys/delegate"
+    },
+    {
+      "name": "OAuth authorization-code keys",
+      "summary": "Authorization-code flow with PKCE: discover at /.well-known/oauth-authorization-server, register a public client, exchange a console API key for a scoped token.",
+      "surface": "GET /.well-known/oauth-authorization-server, POST /oauth/register, GET+POST /oauth/authorize, POST /oauth/token, GET /.well-known/oauth-protected-resource/mcp"
     },
     {
       "name": "Evidence connector",

@@ -35,10 +35,11 @@ For SPM-Polaris, the memory path adds no generative LLM call. Admission, determi
 Beyond save, recall, read and delete, the current release exposes:
 
 - **Owner control.** Correct a source in place while the old text stays as a version; attach usefulness feedback; move lessons through pending, verified and rejected states. See [Correct, rate and promote memory](https://docs.spmos.ai/memory-lifecycle).
-- **Sessions.** Archive a finished session as a summary plus turns, then distil it into pending lessons. A configured extraction model is used first, with a rule fallback. See [Your memory](https://docs.spmos.ai/memory).
+- **Sessions.** Archive a finished session as a summary plus turns, then distil it into pending lessons; refused turns come back as `{index, code}` with the rest ingested. A configured extraction model is used first, with a rule fallback. See [Your memory](https://docs.spmos.ai/memory).
 - **Skills.** Draft, publish and deprecate skills; render one with `POST /v2/skills/{id}/apply` and its slot inputs.
-- **Teams and hand-off.** Informational team records, presence heartbeats, case artifacts and a case timeline. Membership gates team-scoped keys, which stay inside the team's partitions. See [Teams, presence and hand-off](https://docs.spmos.ai/teams).
-- **Delegated keys.** A narrower reusable key with a scope subset, one partition, a TTL and depth at most three.
+- **Teams and hand-off.** Informational team records, presence heartbeats, case artifacts and a case timeline. Membership gates team-scoped keys, which stay inside the team's partitions, and `DELETE /v2/teams/{id}` drops the team record. See [Teams, presence and hand-off](https://docs.spmos.ai/teams).
+- **Delegated keys.** A narrower reusable key with a scope subset (written as `memory:*`, tool names such as `read`/`remember`, or API names), one partition, a TTL and depth at most three.
+- **OAuth keys.** An authorization-code flow with PKCE for clients that cannot store an API key: discover the server at `/.well-known/oauth-authorization-server`, register at `/oauth/register`, and exchange the pasted key for a scoped token. The protected resource is described at `/.well-known/oauth-protected-resource/mcp`.
 - **Evidence connector.** Map CRM-style feeds to observations and signed evidence packs, with evidence-gated task completion. See [Evidence connector](https://docs.spmos.ai/connector).
 - **Lifecycle webhooks.** Six signed event types with stable IDs, replay and at-least-once delivery. See [Lifecycle webhooks](https://docs.spmos.ai/events).
 - **Recall metering.** Per-tenant daily counts; free plans stop at the allowance and paid plans accrue overage, reported by `/v2/usage`.

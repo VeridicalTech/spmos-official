@@ -50,9 +50,10 @@ For SPM-Polaris, the memory path adds no generative LLM call. Dedicated embeddin
 ## Current capabilities (2026-12-05)
 
 - Owner-controlled edits, usefulness feedback, and a pending/verified/rejected lesson gate: https://docs.spmos.ai/memory-lifecycle
-- Session archive and model-assisted distillation with a rule fallback: https://docs.spmos.ai/memory
+- Session archive and model-assisted distillation with a rule fallback; refused turns are reported by index and code: https://docs.spmos.ai/memory
 - Skill rendering with slot inputs: https://docs.spmos.ai/memory-lifecycle
-- Teams, presence, case artifacts, timelines, and team-confined delegated keys: https://docs.spmos.ai/teams
+- Teams (create, members, partitions, delete), presence, case artifacts, timelines, and team-confined delegated keys: https://docs.spmos.ai/teams
+- OAuth authorization-code keys with PKCE (discovery, dynamic registration, token exchange): /.well-known/oauth-authorization-server
 - Evidence connector for CRM-style feeds: https://docs.spmos.ai/connector
 - Signed lifecycle webhooks: https://docs.spmos.ai/events
 - Recall metering reported by /v2/usage: https://docs.spmos.ai/plans

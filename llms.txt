@@ -53,7 +53,8 @@ For SPM-Polaris, the memory path adds no generative LLM call. Dedicated embeddin
 - Session archive and model-assisted distillation with a rule fallback; refused turns are reported by index and code: https://docs.spmos.ai/memory
 - Skill rendering with slot inputs: https://docs.spmos.ai/memory-lifecycle
 - Teams (create, members, partitions, delete), presence, case artifacts, timelines, and team-confined delegated keys: https://docs.spmos.ai/teams
-- OAuth authorization-code keys with PKCE (discovery, dynamic registration, token exchange): /.well-known/oauth-authorization-server
+- OAuth authorization-code keys with PKCE (discovery, dynamic registration, token exchange); tokens are key-bound and die with the key: /.well-known/oauth-authorization-server
+- Password recovery mail with a single-use app link that a scanner cannot spend, six-digit sign-up codes, and per-IP edge limits (120/min /v2, 60/min OAuth, 30/min recovery): https://docs.spmos.ai/authentication
 - Evidence connector for CRM-style feeds: https://docs.spmos.ai/connector
 - Signed lifecycle webhooks: https://docs.spmos.ai/events
 - Recall metering reported by /v2/usage: https://docs.spmos.ai/plans

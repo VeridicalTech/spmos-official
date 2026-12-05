@@ -131,8 +131,13 @@
     },
     {
       "name": "OAuth authorization-code keys",
-      "summary": "Authorization-code flow with PKCE: discover at /.well-known/oauth-authorization-server, register a public client, exchange a console API key for a scoped token.",
+      "summary": "Authorization-code flow with PKCE: discover at /.well-known/oauth-authorization-server, register a public client, exchange a console API key for a scoped token. The token is bound to that key and stops working when the key is revoked.",
       "surface": "GET /.well-known/oauth-authorization-server, POST /oauth/register, GET+POST /oauth/authorize, POST /oauth/token, GET /.well-known/oauth-protected-resource/mcp"
+    },
+    {
+      "name": "Password recovery and edge limits",
+      "summary": "POST /v2/auth/recovery mails a single-use app link; the page confirms before spending it, so an inbox scanner cannot invalidate the link. Sign-up verification uses six digits. Per-IP edge windows apply before authentication: 120/min on /v2, 60/min on OAuth and 30/min on recovery, answered with 429 and Retry-After.",
+      "surface": "POST /v2/auth/recovery, /oauth/*, /v2/*"
     },
     {
       "name": "Evidence connector",
